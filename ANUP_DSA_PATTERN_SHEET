@@ -1,0 +1,145 @@
+DSA Master Pattern Sheet (Arrays → Trie)
+Compiled by Anup Kumar (B.Tech CSE, AKTU)
+
+---
+1. ARRAY PATTERNS
+1. Two Pointer → LeetCode #1 - Two Sum
+2. Sliding Window → LeetCode #3 - Longest Substring Without Repeating Characters
+3. Prefix Sum → LeetCode #53 - Maximum Subarray
+4. Sorting Based → LeetCode #56 - Merge Intervals
+5. Binary Search → LeetCode #33 - Search in Rotated Sorted Array
+6. Hashing / Frequency Map → LeetCode #49 - Group Anagrams
+7. Matrix / 2D Array → LeetCode #48 - Rotate Image
+8. Kadane’s Algorithm → LeetCode #53 - Maximum Subarray
+9. Cyclic Sort / Missing Number → LeetCode #448 - Find All Numbers Disappeared in an Array
+10. Greedy / Rearrangement → LeetCode #122 - Best Time to Buy and Sell Stock II
+
+---
+2. STRING PATTERNS
+1. Two Pointer / Palindrome → LeetCode #5 - Longest Palindromic Substring
+2. Sliding Window → LeetCode #3 - Longest Substring Without Repeating Characters
+3. HashMap / Frequency Count → LeetCode #49 - Group Anagrams
+4. Prefix / Suffix / KMP → LeetCode #28 - Implement strStr()
+5. String Manipulation → LeetCode #151 - Reverse Words in a String
+6. Subsequence / DP → LeetCode #1143 - Longest Common Subsequence
+7. Anagram / Permutation → LeetCode #567 - Permutation in String
+8. Count / Frequency → LeetCode #383 - Ransom Note
+9. Palindrome Partitioning → LeetCode #131 - Palindrome Partitioning
+10. Word Search / Backtracking → LeetCode #79 - Word Search
+
+---
+3. LINKED LIST PATTERNS
+1. Basic Operations → LeetCode #206 - Reverse Linked List
+2. Two Pointer (Fast & Slow) → LeetCode #141 - Linked List Cycle
+3. Merge / Sort / Add → LeetCode #21 - Merge Two Sorted Lists
+4. Reversal Variants → LeetCode #92 - Reverse Linked List II
+5. Detect & Remove Cycle → LeetCode #142 - Linked List Cycle II
+6. Remove Nth Node → LeetCode #19 - Remove Nth Node From End of List
+7. Palindrome Linked List → LeetCode #234 - Palindrome Linked List
+8. Copy List with Random Pointer → LeetCode #138 - Copy List with Random Pointer
+9. Intersection of Linked Lists → LeetCode #160 - Intersection of Two Linked Lists
+10. Swap Nodes → LeetCode #24 - Swap Nodes in Pairs
+
+---
+4. STACK PATTERNS
+1. Basic Stack Usage → LeetCode #20 - Valid Parentheses
+2. Min Stack → LeetCode #155 - Min Stack
+3. Monotonic Stack → LeetCode #739 - Daily Temperatures
+4. Expression Evaluation → LeetCode #150 - Evaluate Reverse Polish Notation
+5. Next Greater Element → LeetCode #496 - Next Greater Element I
+6. Largest Rectangle in Histogram → LeetCode #84 - Largest Rectangle in Histogram
+7. Trapping Rain Water → LeetCode #42 - Trapping Rain Water
+8. Decode String → LeetCode #394 - Decode String
+9. Implement Stack Using Queues → LeetCode #225 - Implement Stack using Queues
+10. Largest Rectangle Area → LeetCode #85 - Maximal Rectangle
+
+---
+5. QUEUE PATTERNS
+1. Simple Queue → LeetCode #232 - Implement Queue using Stacks
+2. Circular Queue / Deque → LeetCode #641 - Design Circular Deque
+3. Sliding Window Maximum → LeetCode #239 - Sliding Window Maximum
+4. BFS Traversal → LeetCode #102 - Binary Tree Level Order Traversal
+5. Rotten Oranges / Grid BFS → LeetCode #994 - Rotting Oranges
+6. Number of Islands → LeetCode #200 - Number of Islands
+7. Walls and Gates → LeetCode #286 - Walls and Gates
+8. Matrix BFS → LeetCode #542 - 01 Matrix
+9. Serialize / Deserialize → LeetCode #297 - Serialize and Deserialize Binary Tree
+10. Clone Graph → LeetCode #133 - Clone Graph
+
+---
+6. TREE PATTERNS
+1. Preorder / Inorder / Postorder → LeetCode #144 / #94 / #145
+2. Height / Depth → LeetCode #104 - Maximum Depth of Binary Tree
+3. Minimum Depth → LeetCode #111 - Minimum Depth of Binary Tree
+4. Diameter of Tree → LeetCode #543 - Diameter of Binary Tree
+5. Path Sum / Root to Leaf → LeetCode #112 / #113
+6. Maximum Path Sum → LeetCode #124 - Binary Tree Maximum Path Sum
+7. Lowest Common Ancestor → LeetCode #236 - Lowest Common Ancestor of a Binary Tree
+8. Validate BST → LeetCode #98 - Validate Binary Search Tree
+9. Symmetric Tree → LeetCode #101 - Symmetric Tree
+10. Balanced Binary Tree → LeetCode #110 - Balanced Binary Tree
+
+---
+7. DFS & BFS PATTERNS
+1. DFS Tree Traversal → LeetCode #94 / #144 / #145
+2. BFS Level Traversal → LeetCode #102 / #107
+3. Shortest Path BFS → LeetCode #127 - Word Ladder
+4. Connected Components DFS → LeetCode #547 - Number of Provinces
+5. Detect Cycle DFS → LeetCode #785 - Is Graph Bipartite?
+6. All Paths from Source to Target → LeetCode #797 - All Paths from Source to Target
+7. Rotting Oranges BFS → LeetCode #994 - Rotting Oranges
+8. Clone Graph → LeetCode #133 - Clone Graph
+9. Word Search DFS → LeetCode #79 - Word Search
+10. Network Delay Time → LeetCode #743 - Network Delay Time
+
+---
+8. GRAPH PATTERNS
+1. Graph Representation → Adjacency List / Matrix
+2. DFS Traversal → LeetCode #200 / #547 / #785
+3. BFS Traversal → LeetCode #102 / #127 / #994
+4. Connected Components → LeetCode #547 / #200
+5. Cycle Detection → LeetCode #207 / #785
+6. Topological Sort → LeetCode #210 / #207
+7. Shortest Path → LeetCode #127 / #743 / #787
+8. Union-Find (DSU) → LeetCode #684 / #721
+9. MST → LeetCode #1135 / #1584
+10. Bipartite Graph Check → LeetCode #785
+
+---
+9. BIT MANIPULATION
+1. Single Number → LeetCode #136 - Single Number
+2. Missing Number → LeetCode #268 - Missing Number
+3. Power of Two → LeetCode #231 - Power of Two
+4. Reverse Bits → LeetCode #190 - Reverse Bits
+5. Number of 1 Bits → LeetCode #191 - Number of 1 Bits
+6. Counting Bits → LeetCode #338 - Counting Bits
+7. XOR Trick → LeetCode #421 - Maximum XOR of Two Numbers in an Array
+8. Subsets Bitmask → LeetCode #78 - Subsets
+9. Gray Code → LeetCode #89 - Gray Code
+10. Divide Two Integers → LeetCode #29 - Divide Two Integers
+
+---
+10. HEAP / PRIORITY QUEUE
+1. Kth Largest Element → LeetCode #215 - Kth Largest Element in an Array
+2. Merge K Sorted Lists → LeetCode #23 - Merge k Sorted Lists
+3. Find Median → LeetCode #295 - Find Median from Data Stream
+4. Top K Frequent Elements → LeetCode #347 - Top K Frequent Elements
+5. Sliding Window Median → LeetCode #480 - Sliding Window Median
+6. Sort Characters by Frequency → LeetCode #451 - Sort Characters By Frequency
+7. Kth Smallest Element → LeetCode #378 - Kth Smallest Element in a Sorted Matrix
+8. Ugly Number → LeetCode #264 - Ugly Number II
+9. Reorganize String → LeetCode #767 - Reorganize String
+10. Task Scheduler → LeetCode #621 - Task Scheduler
+
+---
+11. TRIE PATTERNS
+1. Implement Trie → LeetCode #208 - Implement Trie (Prefix Tree)
+2. Add / Search → LeetCode #208 - Implement Trie (Prefix Tree)
+3. Delete Word → LeetCode #212 - Word Search II
+4. Word Search → LeetCode #79 - Word Search
+5. Auto-complete / Prefix Search → LeetCode #642 - Design Search Autocomplete System
+6. Replace Words → LeetCode #648 - Replace Words
+7. Count Words → LeetCode #677 - Map Sum Pairs
+8. Longest Word → LeetCode #720 - Longest Word in Dictionary
+9. Concatenated Words → LeetCode #472 - Concatenated Words
+10. Palindrome Pairs → LeetCode #336 - Palindrome Pairs
